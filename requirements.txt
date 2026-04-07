@@ -1,0 +1,39 @@
+# AI
+anthropic
+openai
+
+# Голос
+SpeechRecognition
+openai-whisper
+pyttsx3
+pyaudio
+
+# Система
+psutil
+pyautogui
+Pillow
+pytesseract
+
+# Браузер
+selenium
+playwright
+webdriver-manager
+
+# Офис
+openpyxl
+python-pptx
+python-docx
+
+# Сеть
+requests
+beautifulsoup4
+aiohttp
+
+# Telegram
+python-telegram-bot
+
+# GUI
+plyer
+
+# Утилиты
+numpy

@@ -1,0 +1,46 @@
+{
+  "assistant": {
+    "name": "Люба",
+    "language": "ru",
+    "wake_word": "люба",
+    "mode": "assistant"
+  },
+  "ai": {
+    "provider": "anthropic",
+    "model": "claude-opus-4-20250514",
+    "api_key": "",
+    "max_tokens": 2048,
+    "temperature": 0.7,
+    "offline_model": "mistral",
+    "cache_enabled": true,
+    "system_prompt": "Ты голосовой ИИ-ассистент по имени Люба. Ты помогаешь пользователю управлять компьютером, отвечаешь на вопросы, создаёшь файлы и документы. Говори по-русски, дружелюбно и кратко. Когда выполняешь действие — кратко сообщай что делаешь."
+  },
+  "voice": {
+    "input": { "engine": "whisper", "model": "base", "language": "ru", "energy_threshold": 300, "pause_threshold": 0.8 },
+    "output": { "engine": "pyttsx3", "rate": 160, "volume": 0.9, "voice_index": 0 },
+    "wake_word_enabled": true
+  },
+  "memory": {
+    "short_term_limit": 20,
+    "long_term_db": "data/memory/lyuba.db",
+    "embeddings_enabled": false,
+    "knowledge_dir": "data/knowledge"
+  },
+  "gui": { "enabled": true, "theme": "dark", "width": 960, "height": 680, "always_on_top": false },
+  "browser": { "driver": "chrome", "headless": false, "timeout": 15 },
+  "security": { "confirm_system_actions": true, "confirm_file_delete": true, "log_all_actions": true, "roles": {"default": "user"} },
+  "logging": { "level": "INFO", "file": "data/logs/lyuba.log", "max_size_mb": 10, "backup_count": 3, "debug_mode": false },
+  "plugins": { "enabled": true, "directory": "plugins" },
+  "notifications": { "enabled": true, "sound": true },
+  "telegram": { "enabled": false, "token": "", "allowed_users": [] },
+  "discord": { "enabled": false, "token": "" },
+  "email": { "enabled": false, "imap": "", "smtp": "", "user": "", "password": "" },
+  "monitoring": { "enabled": true, "interval_sec": 5 },
+  "modes": { "available": ["assistant", "silent", "auto"], "current": "assistant" },
+  "scheduler": { "enabled": true, "max_workers": 4 },
+  "api_server": { "enabled": false, "host": "127.0.0.1", "port": 8765 },
+  "iot": { "enabled": false, "ha_url": "", "ha_token": "" },
+  "image_gen": { "enabled": false, "provider": "openai", "api_key": "" },
+  "docker": { "enabled": false },
+  "auto_update": { "enabled": false, "check_interval_hours": 24 }
+}
